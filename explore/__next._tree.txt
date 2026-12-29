@@ -1,5 +1,5 @@
-:HL["/fieldnotes-site/_next/static/chunks/3lovoffxy9q6h.css","style"]
+:HL["/fieldnotes-site/_next/static/chunks/3rii5bijjy3df.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"explore","h":96,"c":"$Q2"}]]
-0:{"b":"_eBHBTAYzsnO57X9s09-T","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EavLA_mZzlUCyHM7PFx-s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
