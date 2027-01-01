@@ -1,6 +1,6 @@
-:HL["/fieldnotes-site/_next/static/chunks/3ornxs-j5tno0.css","style"]
+:HL["/fieldnotes-site/_next/static/chunks/1zlelyadvixdj.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"semiconductors","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"sectors","h":262240,"c":"$Q2"}]]
-0:{"b":"Dykh23RY2obylXqsdBYRI","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"8rdV6aJjHJLnyH-hIUwfi","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
